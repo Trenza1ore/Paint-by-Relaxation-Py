@@ -1,0 +1,6 @@
+include CMakeLists.txt
+recursive-include include *.hpp
+recursive-include src *.cpp *.hpp
+recursive-include python *.cpp
+recursive-include examples *.py *.cpp
+recursive-include tests *.cpp *.py
